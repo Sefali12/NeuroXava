@@ -33,7 +33,7 @@ export const emotionHistoryStore: EmotionData[] = [
 export const journalStore: JournalEntry[] = [];
 export const cbtStore: CbtSession[] = [];
 
-export let userSettings = {
+export const userSettings = {
   isDark: true,
   notifications: true,
   language: "English"

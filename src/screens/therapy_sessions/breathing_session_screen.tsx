@@ -30,7 +30,8 @@ export function BreathingSessionScreen() {
     setCycles(0);
     setRunning(false);
     setPaused(false);
-  }, [patternId]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [patternId, pattern]);
 
   useEffect(() => {
     if (!running || paused) return;

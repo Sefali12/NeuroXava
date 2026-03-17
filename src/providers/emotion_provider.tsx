@@ -111,6 +111,7 @@ export function EmotionProvider({ children }: { children: ReactNode }) {
       getEmotionDistribution,
       getMostFrequentEmotion
     }),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
     [currentEmotion, emotionHistory, isAnalyzing, wellnessScore, streakDays, isBlockchainSynced]
   );
 
